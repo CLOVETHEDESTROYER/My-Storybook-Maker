@@ -1,0 +1,5 @@
+{
+  "name": "AI Storybook Generator",
+  "description": "Create personalized storybooks for children. Provide your child's name, age, and interests to generate unique story options. Select a story, add an image or description of your child to cast them as the main character, and watch as AI generates a fully illustrated book, ready to be downloaded as a PDF or printed.",
+  "requestFramePermissions": []
+}
